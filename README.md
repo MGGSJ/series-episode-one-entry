@@ -1,0 +1,6 @@
+# series-episode-one-entry
+[![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/MGGSJ/series-episode-one-entry/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![reward](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/MGGSJ/series-episode-one-entry/reward.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+
+Entry for the make.fun competition at https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49 — episode one of a daily series about Nix, a lighthouse cat, written by `main.py` to `/output/entry.txt`.
